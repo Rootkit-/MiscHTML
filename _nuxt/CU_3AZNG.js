@@ -1,7 +1,7 @@
-import {x as defineComponent, ap as useAuth, aP as useWatchedVideos, aM as useUserPreferences, aO as useVideoPreviewManager, aE as useRoute, aX as watch, $ as onMounted, ab as setInterval, Y as onBeforeUnmount, X as onBeforeRouteLeave, Z as onDeactivated, ae as stopAllVideoPreviews, a6 as ref, a2 as openBlock, r as createElementBlock, v as createVNode, aZ as withCtx, o as createBaseVNode, a8 as renderSlot, I as Icon, q as createCommentVNode, U as normalizeClass, af as toDisplayString, b0 as withModifiers, a_ as withDirectives, aV as vShow, aj as unref, C as ClientOnly, V as normalizeStyle, a$ as withKeys, F as Fragment, a7 as renderList, c as NuxtLink, p as createBlock, T as Teleport, u as createTextVNode, aU as vModelText, n as computed, R as nextTick, aF as useRouter, Q as navigateTo, ah as trackVideoElement, i as _export_sfc} from "./C9QtBF4C.js";
-import {V as VideoRatingBadge} from "./C-BWbHgg.js";
-import {u as useVideoUrl} from "./C8AcHSZZ.js";
-import {t as toModelSlug} from "./D2n-f63N.js";
+import {x as defineComponent, ap as useAuth, aP as useWatchedVideos, aM as useUserPreferences, aO as useVideoPreviewManager, aE as useRoute, aX as watch, $ as onMounted, ab as setInterval, Y as onBeforeUnmount, X as onBeforeRouteLeave, Z as onDeactivated, ae as stopAllVideoPreviews, a6 as ref, a2 as openBlock, r as createElementBlock, v as createVNode, aZ as withCtx, o as createBaseVNode, a8 as renderSlot, I as Icon, q as createCommentVNode, U as normalizeClass, af as toDisplayString, b0 as withModifiers, a_ as withDirectives, aV as vShow, aj as unref, C as ClientOnly, V as normalizeStyle, a$ as withKeys, F as Fragment, a7 as renderList, c as NuxtLink, p as createBlock, T as Teleport, u as createTextVNode, aU as vModelText, n as computed, R as nextTick, aF as useRouter, Q as navigateTo, ah as trackVideoElement, i as _export_sfc} from "https://pmvhaven.com/_nuxt/C9QtBF4C.js";
+import {V as VideoRatingBadge} from "https://pmvhaven.com/_nuxt/C-BWbHgg.js";
+import {u as useVideoUrl} from "https://pmvhaven.com/_nuxt/C8AcHSZZ.js";
+import {t as toModelSlug} from "https://pmvhaven.com/_nuxt/D2n-f63N.js";
 function useOptimizedImage() {
     function getVideoThumbnail(video, size="md") {
         if (!video)
